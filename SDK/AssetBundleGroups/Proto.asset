@@ -16,7 +16,7 @@ MonoBehaviour:
   isDefault: 0
   addressableAssetGroups:
   - {fileID: 11400000, guid: 8056bd77f330a8348bb12d7cb956bea0, type: 2}
-  selected: 1
+  selected: 0
   exportAfterBuild: 1
   exportMode: 0
   modDescription: Prototype asset mod example

@@ -30,6 +30,7 @@ Material:
   - TEXTURE_MAX8
   - _NORMALMAP
   - _SIMPLESTOCHASTIC
+  - _USEDETAILMASK_ON
   - _USEMOSSDIRECTION_ON
   - _USENORMALMAP_ON
   - _USEOCCLUSION_ON
@@ -174,6 +175,8 @@ Material:
     m_Ints: []
     m_Floats:
     - HeaderColorMask: 0
+    - HeaderDetailMaps: 0
+    - HeaderDetailMapsSpace: 0
     - HeaderFresnel1: 0
     - HeaderGeneral: 0
     - HeaderMetallic: 0
@@ -189,6 +192,7 @@ Material:
     - HeaderMoss: 0
     - HeaderMossMasks: 0
     - HeaderMossSlope: 0
+    - HeaderSSS: 0
     - HeaderSubMossAlbedo: 0
     - HeaderSubNormal: 0
     - HeaderSubStochastic: 0
@@ -201,6 +205,7 @@ Material:
     - Label_UseMossMaskWithAlpha2: 0
     - MODED: 0
     - TEXTURE: 1
+    - WarningTexMissing: 0
     - _ALPHAMODE: 0
     - _AUTONORMAL: 0
     - _AlphaClip: 0
@@ -307,6 +312,7 @@ Material:
     - _UseCausticRainbow: 1
     - _UseCausticsFromAbove: 1
     - _UseColorMask: 0
+    - _UseDetailMask: 1
     - _UseEmission: 0
     - _UseMossDirection: 1
     - _UseMossFresnel: 0
@@ -324,7 +330,7 @@ Material:
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.6132076, g: 0.6132076, b: 0.6132076, a: 1}
+    - _BaseColor: {r: 0.5377358, g: 0.22781016, b: 0.083704166, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _DRAWERVectorSlider_MossFresnelFirstSliderSecondSliderThirdSlider_MOSS_UseMossFresnel: {r: 0,
         g: 0, b: 0, a: 0}

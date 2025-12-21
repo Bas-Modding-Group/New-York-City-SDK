@@ -31,6 +31,7 @@ Material:
   - TEXTURE_MAX8
   - _NORMALMAP
   - _SIMPLESTOCHASTIC
+  - _USEDETAILMASK_ON
   - _USEMOSSDIRECTION_ON
   - _USEMOSSMETALMAP_ON
   - _USENORMALMAP_ON
@@ -176,6 +177,8 @@ Material:
     m_Ints: []
     m_Floats:
     - HeaderColorMask: 0
+    - HeaderDetailMaps: 0
+    - HeaderDetailMapsSpace: 0
     - HeaderFresnel1: 0
     - HeaderGeneral: 0
     - HeaderMetallic: 0
@@ -191,6 +194,7 @@ Material:
     - HeaderMoss: 0
     - HeaderMossMasks: 0
     - HeaderMossSlope: 0
+    - HeaderSSS: 0
     - HeaderSubMossAlbedo: 0
     - HeaderSubNormal: 0
     - HeaderSubStochastic: 0
@@ -203,6 +207,7 @@ Material:
     - Label_UseMossMaskWithAlpha2: 0
     - MODED: 0
     - TEXTURE: 1
+    - WarningTexMissing: 0
     - _ALPHAMODE: 0
     - _AUTONORMAL: 0
     - _AlphaClip: 0
@@ -309,6 +314,7 @@ Material:
     - _UseCausticRainbow: 1
     - _UseCausticsFromAbove: 1
     - _UseColorMask: 0
+    - _UseDetailMask: 1
     - _UseEmission: 0
     - _UseMossDirection: 1
     - _UseMossFresnel: 0
